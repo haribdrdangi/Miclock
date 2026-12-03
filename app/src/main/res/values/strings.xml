@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MicLock</string>
+    <string name="brand_wordmark">MICLOCK</string>
+
+    <!-- Ultra-minimal Hero Labels -->
+    <string name="hero_state_locked">LOCKED</string>
+    <string name="hero_state_default">IDLE</string>
+    <string name="hero_state_switching">SYNC</string>
+    <string name="hero_toggle_cd_on">Phone mic locked. Swipe down or tap to unlock.</string>
+    <string name="hero_toggle_cd_off">Phone mic unlocked. Swipe up or tap to lock.</string>
+
+    <!-- Compact Engine Pills -->
+    <string name="engine_shizuku">SHIZUKU</string>
+    <string name="engine_standard">STD</string>
+    <string name="engine_setup">SETUP</string>
+    <string name="engine_pill_cd">Engine %1$s</string>
+
+    <!-- Minimal Mic & Speaker Pickers -->
+    <string name="route_input_phone_mic">PHONE</string>
+    <string name="route_input_default">AUTO</string>
+    <string name="route_input_headset_mic">EXT</string>
+    <string name="route_input_usb_mic">USB</string>
+    <string name="route_input_bt_mic">BT</string>
+    <string name="route_output_wired_iem">IEM</string>
+    <string name="route_output_usb">USB</string>
+    <string name="route_output_bluetooth">BT</string>
+    <string name="route_output_speaker">SPK</string>
+    <string name="route_output_earpiece">EAR</string>
+    <string name="route_hfp_suppressed">HFP OFF</string>
+    <string name="route_iem_override">IEM FIX</string>
+    <string name="picker_mic_title">MIC</string>
+    <string name="picker_speaker_title">OUT</string>
+    <string name="picker_mic_cd">Microphone %1$s. Tap to switch.</string>
+    <string name="picker_speaker_cd">Output %1$s. Tap to switch.</string>
+    <string name="picker_close_cd">Close picker</string>
+
+    <!-- Minimal Pixel Setup Sheet -->
+    <string name="setup_sheet_title">ENGINE</string>
+    <string name="setup_shizuku_title">SHIZUKU</string>
+    <string name="setup_shizuku_ready">UID 2000</string>
+    <string name="setup_shizuku_permission">AUTH NEEDED</string>
+    <string name="setup_shizuku_not_running">OFFLINE</string>
+    <string name="setup_shizuku_not_installed">STD MODE</string>
+    <string name="setup_shizuku_binding">LINKING</string>
+    <string name="setup_shizuku_dead">OFFLINE</string>
+    <string name="setup_action_authorize">AUTH</string>
+    <string name="setup_action_reconnect">SYNC</string>
+    <string name="setup_permissions_title">ACCESS</string>
+    <string name="setup_perm_mic_title">MIC</string>
+    <string name="setup_perm_bt_title">BT</string>
+    <string name="setup_perm_notif_title">ALERTS</string>
+    <string name="setup_action_grant">ALLOW</string>
+    <string name="setup_status_granted">OK</string>
+    <string name="setup_close_cd">Close engine sheet</string>
+
+    <!-- Quick Settings Tile -->
+    <string name="qs_tile_label">Phone Mic</string>
+    <string name="qs_tile_subtitle_off">Off</string>
+    <string name="qs_tile_subtitle_format">%1$s · %2$s</string>
+
+    <!-- Foreground Service Notification -->
+    <string name="notif_channel_name">Active Mic Routing</string>
+    <string name="notif_channel_desc">Shows when MicLock is forcing the built-in phone microphone</string>
+    <string name="notif_title">Phone Mic Locked</string>
+    <string name="notif_text_format">Output: %1$s · %2$s</string>
+    <string name="notif_action_turn_off">Turn Off</string>
+
+    <!-- Feedback / Errors -->
+    <string name="msg_fallback_standard">STD MODE</string>
+    <string name="msg_shizuku_reconnected">SHIZUKU ON</string>
+    <string name="msg_permission_needed">ALLOW MIC</string>
+    <string name="msg_routing_restored">RESTORED</string>
+    <string name="action_undo">UNDO</string>
+</resources>

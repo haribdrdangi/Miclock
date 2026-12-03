@@ -1,0 +1,8 @@
+{
+  "name": "MicLock",
+  "description": "Minimalist gesture-driven audio routing utility that locks the built-in phone microphone while keeping audio output routed to wired IEMs, USB DACs, or Bluetooth headphones via Shizuku or standard Android audio routing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

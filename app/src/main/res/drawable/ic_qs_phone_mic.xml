@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="16"
+    android:viewportHeight="16">
+    <!-- Crisp pixel-grid microphone icon for Quick Settings tile -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M6,0h4v1h1v1h1v7h-1v1h-1v1h-4v-1h-1v-1h-1v-7h1v-1h1zM2,8h1v2h1v1h2v1h4v-1h2v-1h1v-2h1v2h-1v2h-2v1h-2v2h3v1h-8v-1h3v-2h-2v-1h-2v-2h-1z" />
+</vector>
